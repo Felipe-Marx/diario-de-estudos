@@ -5,6 +5,19 @@ Workspace de estudos com login, perfil personalizável (personagem pixelado ou i
 - **Backend:** Node 20.12+ + Express, SQLite local ou PostgreSQL no Supabase, autenticação com JWT em cookie httpOnly e senhas com bcrypt
 - **Frontend:** React + TypeScript + Vite 6 (`client/`)
 
+<details>
+<summary>Ver capturas do app</summary>
+
+#### Hoje
+
+![Tela Hoje](./docs/screenshots/today.png)
+
+#### Tarefas
+
+![Tela Tarefas](./docs/screenshots/tasks.png)
+
+</details>
+
 ## Como rodar
 
 Requisitos: Node 20.12 ou mais novo. A lista de requisitos funcionais e de execução está em [REQUIREMENTS.md](./REQUIREMENTS.md). As dependências JavaScript são declaradas nos `package.json` e fixadas pelos arquivos `package-lock.json`; não usamos `requirements.txt`, que é o formato de dependências Python.
