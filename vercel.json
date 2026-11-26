@@ -5,7 +5,6 @@
       "root": ".",
       "framework": "express",
       "entrypoint": "api/[...path].js",
-      "buildCommand": "npm run build",
       "functions": {
         "api/[...path].js": {
           "maxDuration": 30
