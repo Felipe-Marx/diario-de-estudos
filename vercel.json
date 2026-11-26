@@ -5,6 +5,7 @@
       "root": ".",
       "framework": "express",
       "entrypoint": "api/[...path].js",
+      "buildCommand": "echo 'API entrypoint is plain JavaScript; no build needed'",
       "functions": {
         "api/[...path].js": {
           "maxDuration": 30
